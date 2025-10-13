@@ -22,8 +22,10 @@
     "compile": "tsc -b ./tsconfig.build.json && yarn copy:resources && yarn cpy package.json dist && patch-package-json-main"
   },
   "dependencies": {
+    "@ama-mcp/core": "workspace:^",
+    "@ama-mcp/github": "workspace:^",
     "@modelcontextprotocol/sdk": "~1.19.0",
-    "@octokit/rest": "^22.0.0",
+    "@octokit/rest": "~22.0.0",
     "tslib": "^2.6.2",
     "zod": "~3.25.76"
   },
